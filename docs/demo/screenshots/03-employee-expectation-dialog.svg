@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <rect width="1400" height="900" rx="32" fill="#DDE7F2"/>
+  <rect x="0" y="0" width="1400" height="900" fill="#0E1F53" fill-opacity="0.2"/>
+  <rect x="170" y="90" width="1060" height="720" rx="30" fill="white" stroke="#D8E4F1"/>
+  <rect x="220" y="164" width="960" height="150" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="220" y="342" width="560" height="390" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="804" y="342" width="376" height="390" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="250" y="408" width="500" height="92" rx="18" fill="white" stroke="#D8E4F1"/>
+  <rect x="250" y="522" width="500" height="92" rx="18" fill="white" stroke="#D8E4F1"/>
+  <rect x="838" y="420" width="308" height="52" rx="14" fill="white" stroke="#D8E4F1"/>
+  <rect x="838" y="492" width="308" height="110" rx="14" fill="white" stroke="#D8E4F1"/>
+  <rect x="838" y="622" width="308" height="58" rx="16" fill="#0E1F53"/>
+  <text x="220" y="146" fill="#02839A" font-size="20" font-family="Arial" font-weight="700">Expectation detail</text>
+  <text x="220" y="240" fill="#0E1F53" font-size="34" font-family="Arial" font-weight="700">Full expectation, evidence list, and add-evidence form</text>
+  <text x="220" y="772" fill="#58708F" font-size="22" font-family="Arial">Placeholder visual for screenshot</text>
+</svg>

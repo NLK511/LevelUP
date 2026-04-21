@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <rect width="1400" height="900" rx="32" fill="#EEF4FB"/>
+  <rect x="90" y="70" width="1220" height="760" rx="28" fill="white" stroke="#D8E4F1"/>
+  <rect x="90" y="70" width="1220" height="52" rx="28" fill="#0E1F53"/>
+  <circle cx="130" cy="96" r="8" fill="#60EFF2"/>
+  <circle cx="156" cy="96" r="8" fill="#02A4BD"/>
+  <circle cx="182" cy="96" r="8" fill="#DFF8FB"/>
+  <rect x="470" y="180" width="460" height="520" rx="28" fill="#F9FCFF" stroke="#D8E4F1"/>
+  <text x="700" y="260" text-anchor="middle" fill="#0E1F53" font-size="40" font-family="Arial" font-weight="700">Login page</text>
+  <text x="700" y="308" text-anchor="middle" fill="#58708F" font-size="22" font-family="Arial">Local sign-in and optional Microsoft SSO</text>
+  <rect x="560" y="360" width="280" height="56" rx="14" fill="white" stroke="#D8E4F1"/>
+  <rect x="560" y="444" width="280" height="56" rx="14" fill="white" stroke="#D8E4F1"/>
+  <rect x="560" y="534" width="280" height="60" rx="16" fill="#0E1F53"/>
+  <text x="700" y="573" text-anchor="middle" fill="white" font-size="24" font-family="Arial" font-weight="700">Sign in</text>
+  <text x="700" y="656" text-anchor="middle" fill="#02839A" font-size="20" font-family="Arial">Placeholder visual for screenshot</text>
+</svg>

@@ -1,0 +1,7 @@
+# Root workspace noise
+/package-lock.json
+
+# App-local runtime artifacts
+/levelup-app/.env
+/levelup-app/.next/
+/levelup-app/node_modules/

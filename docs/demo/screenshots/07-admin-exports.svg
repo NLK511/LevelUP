@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <rect width="1400" height="900" rx="32" fill="#EEF4FB"/>
+  <rect x="70" y="50" width="1260" height="800" rx="28" fill="white" stroke="#D8E4F1"/>
+  <rect x="70" y="50" width="1260" height="74" rx="28" fill="#0E1F53"/>
+  <rect x="120" y="200" width="320" height="210" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="470" y="200" width="320" height="210" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="820" y="200" width="320" height="210" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="295" y="440" width="320" height="210" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <rect x="645" y="440" width="320" height="210" rx="22" fill="#F8FBFF" stroke="#D8E4F1"/>
+  <text x="120" y="146" fill="#02839A" font-size="20" font-family="Arial" font-weight="700">Admin exports</text>
+  <text x="120" y="182" fill="#0E1F53" font-size="34" font-family="Arial" font-weight="700">Operational CSV downloads for users, ladder, evidence, reviews, and progress</text>
+  <text x="120" y="790" fill="#58708F" font-size="22" font-family="Arial">Placeholder visual for screenshot</text>
+</svg>

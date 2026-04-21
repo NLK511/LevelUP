@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LevelUP demo deck</title>
+    <style>
+      :root {
+        --bg: #f3f7fc;
+        --ink: #132447;
+        --muted: #58708f;
+        --primary: #0e1f53;
+        --accent: #02a4bd;
+        --border: rgba(14, 31, 83, 0.12);
+        --surface: rgba(255, 255, 255, 0.96);
+        --shadow: 0 18px 48px rgba(9, 21, 59, 0.12);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        color: var(--ink);
+        background: linear-gradient(180deg, #f7fbff 0%, #eef4fb 48%, #f5f8fc 100%);
+      }
+      .deck {
+        width: min(1180px, calc(100vw - 40px));
+        margin: 24px auto 56px;
+        display: grid;
+        gap: 28px;
+      }
+      .slide {
+        min-height: 680px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        padding: 34px;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        gap: 22px;
+        page-break-after: always;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 28px;
+        align-items: center;
+      }
+      .two-col {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 26px;
+        align-items: start;
+      }
+      h1, h2 { margin: 0 0 10px; letter-spacing: -0.02em; }
+      h1 { font-size: 2.8rem; }
+      h2 { font-size: 2rem; }
+      p, li { line-height: 1.55; }
+      .muted { color: var(--muted); }
+      .badge {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(2, 164, 189, 0.12);
+        color: #02839a;
+        font-weight: 700;
+        margin-bottom: 14px;
+      }
+      .visual {
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        background: white;
+        overflow: hidden;
+      }
+      .visual img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .panel {
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 18px 20px;
+        background: rgba(255,255,255,0.75);
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+      ul { margin: 0; padding-left: 20px; }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      .cta {
+        display: inline-block;
+        padding: 12px 18px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--primary), #14307d 72%, var(--accent));
+        color: white;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      @media print {
+        body { background: white; }
+        .deck { width: 100%; margin: 0; }
+        .slide { border: none; box-shadow: none; border-radius: 0; min-height: auto; }
+      }
+      @media (max-width: 900px) {
+        .hero, .two-col, .grid-2 { grid-template-columns: 1fr; }
+        .slide { padding: 22px; }
+        h1 { font-size: 2.1rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="deck">
+      <section class="slide">
+        <div class="hero">
+          <div>
+            <div class="badge">LevelUP demo</div>
+            <h1>A clearer growth journey from expectation to evidence to manager feedback</h1>
+            <p class="muted">
+              This app is built around one practical workflow: show employees what "next level" means,
+              let them attach evidence to concrete expectations, and give managers a lightweight way to review only what is shared.
+            </p>
+            <div class="grid-2">
+              <div class="panel">
+                <strong>User journey</strong>
+                <p class="muted">Target level → expectations → evidence → manager review → visible progress</p>
+              </div>
+              <div class="panel">
+                <strong>Why it matters</strong>
+                <p class="muted">It turns vague career conversations into a shared, inspectable record tied to the ladder.</p>
+              </div>
+            </div>
+          </div>
+          <div class="visual">
+            <img src="screenshots/02-employee-dashboard.png" alt="LevelUP employee dashboard overview" />
+          </div>
+        </div>
+        <div class="footer"><span>Slide 1</span><span>Overview</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Entry point</div>
+          <h2>Simple sign-in for internal users</h2>
+        </div>
+        <div class="two-col">
+          <div class="visual">
+            <img src="screenshots/01-login.png" alt="LevelUP login page" />
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Users can sign in with local credentials and the app is ready for optional Microsoft SSO</li>
+              <li>There is no separate tooling for employees, managers, and admins: access changes based on role and reporting structure</li>
+              <li>This keeps the entry point simple while still enforcing visibility rules later in the workflow</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer"><span>Slide 2</span><span>Starting the journey</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Employee flow</div>
+          <h2>The employee starts from the target level, not from an empty form</h2>
+        </div>
+        <div class="two-col">
+          <div class="visual">
+            <img src="screenshots/02-employee-dashboard.png" alt="Employee dashboard" />
+          </div>
+          <div class="panel">
+            <ul>
+              <li>The page anchors the conversation around assigned path, current level, and target level</li>
+              <li>Expectations are grouped by pillar so the employee can browse the ladder in manageable chunks</li>
+              <li>Coverage and validated percentages make progress visible without pretending to automate promotions</li>
+              <li>The useful difference here is specificity: employees see exactly which target-level expectations still lack evidence</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer"><span>Slide 3</span><span>Employee landing point</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Employee flow</div>
+          <h2>Each expectation becomes a working area for evidence, not just a checklist item</h2>
+        </div>
+        <div class="two-col">
+          <div class="visual">
+            <img src="screenshots/03-employee-expectation-dialog.png" alt="Expectation detail dialog" />
+          </div>
+          <div class="panel">
+            <ul>
+              <li>Opening an expectation shows the full text, related guidance, existing evidence, and latest review signal in one place</li>
+              <li>The employee can add evidence immediately from the same dialog instead of switching screens</li>
+              <li>Private vs shared visibility matters: employees can collect notes for themselves before deciding what to expose to the manager</li>
+              <li>This is one of the key product values: evidence is attached to a specific ladder expectation, so growth discussions stay grounded</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer"><span>Slide 4</span><span>Expectation to evidence</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Manager flow</div>
+          <h2>Managers review only what matters: shared evidence from direct reports</h2>
+        </div>
+        <div class="grid-2">
+          <div class="visual">
+            <img src="screenshots/04-manager-dashboard.png" alt="Manager dashboard" />
+          </div>
+          <div class="visual">
+            <img src="screenshots/05-manager-review.png" alt="Manager review screen" />
+          </div>
+        </div>
+        <div class="panel">
+          <ul>
+            <li>The manager dashboard gives a compact view of direct-report progress, refused items, challenged items, and recent activity</li>
+            <li>The review screen is scoped to shared evidence only, which respects privacy while still enabling coaching</li>
+            <li>Reviews are lightweight: validated, challenged, or refused, with comments and retained history</li>
+            <li>The unique value here is focus: managers do not need to infer progress from scattered notes or separate documents</li>
+          </ul>
+        </div>
+        <div class="footer"><span>Slide 5</span><span>Manager review loop</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Admin flow</div>
+          <h2>Admins keep the ladder and assignments usable without leaving the app</h2>
+        </div>
+        <div class="grid-2">
+          <div class="visual">
+            <img src="screenshots/06-admin-users.png" alt="Admin user assignments" />
+          </div>
+          <div class="visual">
+            <img src="screenshots/07-admin-ladder.png" alt="Admin ladder management" />
+          </div>
+        </div>
+        <div class="panel">
+          <ul>
+            <li>Assignments and ladder structure are editable from the same operational area</li>
+            <li>Admins can set path, current level, target level, and manager relationships directly in the app</li>
+            <li>They can also create new ladder entities or adjust existing structure without touching the database manually</li>
+            <li>This keeps the rest of the product usable as the organization and ladder evolve</li>
+          </ul>
+        </div>
+        <div class="footer"><span>Slide 6</span><span>Admin operations</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Journey 1</div>
+          <h2>Employee journey: inspect progress, compare feedback, and submit new shared evidence</h2>
+        </div>
+        <div class="grid-2">
+          <div class="visual">
+            <img src="screenshots/02-employee-dashboard.png" alt="Employee dashboard with reviewed expectations" />
+          </div>
+          <div class="visual">
+            <img src="screenshots/03-employee-expectation-dialog.png" alt="Employee expectation dialog with shared evidence form" />
+          </div>
+        </div>
+        <div class="panel">
+          <ul>
+            <li>The employee opens the dashboard and immediately sees target-level expectations grouped by pillar</li>
+            <li>In the list, they can spot one expectation with accepted evidence and another with refused evidence</li>
+            <li>They open an expectation, review the context and prior feedback, and add a new evidence entry</li>
+            <li>The new evidence is marked as shared, so it becomes visible to the direct coach/manager for review</li>
+            <li>This makes the follow-up loop explicit: missing evidence, weak evidence, and new evidence all live in the same place</li>
+          </ul>
+        </div>
+        <div class="footer"><span>Slide 7</span><span>Complete employee journey</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Journey 2</div>
+          <h2>Manager journey: review the ladder situation of a direct report</h2>
+        </div>
+        <div class="grid-2">
+          <div class="visual">
+            <img src="screenshots/04-manager-dashboard.png" alt="Manager dashboard with direct reports" />
+          </div>
+          <div class="visual">
+            <img src="screenshots/05-manager-review.png" alt="Manager review view for a direct report" />
+          </div>
+        </div>
+        <div class="panel">
+          <ul>
+            <li>The manager starts from the direct-report dashboard to understand who needs attention</li>
+            <li>Coverage, validated percentage, challenged items, refused items, and recent activity help frame the conversation quickly</li>
+            <li>Opening one report shows the ladder situation expectation by expectation, with only shared evidence visible</li>
+            <li>The manager can validate strong evidence or refuse/challenge weak evidence with a comment that stays attached to the record</li>
+            <li>The result is a focused review flow grounded in observable examples instead of memory or status narration</li>
+          </ul>
+        </div>
+        <div class="footer"><span>Slide 8</span><span>Complete manager journey</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Journey 3</div>
+          <h2>Admin journey: assign structure to people and evolve the ladder</h2>
+        </div>
+        <div class="grid-2">
+          <div class="visual">
+            <img src="screenshots/06-admin-users.png" alt="Admin user assignment page" />
+          </div>
+          <div class="visual">
+            <img src="screenshots/07-admin-ladder.png" alt="Admin ladder management page" />
+          </div>
+        </div>
+        <div class="panel">
+          <ul>
+            <li>The admin assigns a path and current/target levels to employees and connects employees to managers</li>
+            <li>Those assignments directly shape what the employee sees in the dashboard and what the manager can review</li>
+            <li>From the ladder page, the admin can create a new level or adjust an existing ladder structure by adding paths, levels, pillars, and expectations</li>
+            <li>This is the operational backbone of the app: the ladder and user relationships are not separate configuration files, they are managed in-product</li>
+          </ul>
+        </div>
+        <div class="footer"><span>Slide 9</span><span>Complete admin journey</span></div>
+      </section>
+
+      <section class="slide">
+        <div>
+          <div class="badge">Close</div>
+          <h2>Core value proposition</h2>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <strong>Employees get clarity</strong>
+            <p class="muted">They can see the exact expectations for the target level and attach evidence directly where it belongs.</p>
+          </div>
+          <div class="panel">
+            <strong>Managers get a clean review loop</strong>
+            <p class="muted">They review shared evidence in context, not disconnected status updates or memory-based summaries.</p>
+          </div>
+          <div class="panel">
+            <strong>Admins get a working ladder system</strong>
+            <p class="muted">The ladder, assignments, and exports are all part of one operational tool.</p>
+          </div>
+          <div class="panel">
+            <strong>The differentiator</strong>
+            <p class="muted">The app ties growth conversations to concrete expectations, evidence, and review history instead of generic career notes.</p>
+          </div>
+        </div>
+        <div class="footer"><span>Slide 10</span><span>Value proposition</span></div>
+      </section>
+    </main>
+  </body>
+</html>
